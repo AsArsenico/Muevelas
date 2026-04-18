@@ -1,0 +1,10 @@
+# Entorno virtual
+venv/
+.venv/
+__pycache__/
+
+# Secretos (¡Súper importante!)
+.env
+
+# Base de datos local
+db_conocimiento/
