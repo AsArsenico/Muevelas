@@ -15,7 +15,7 @@ def generar_pregunta_trivia(tematica):
     if not fragmento:
         return None
     instrucciones = (
-        "Eres un profesor que ACTÚA COMO UN API PURA. " # <-- Esto le quita lo humano
+        "Eres un profesor que ACTÚA COMO UN API PURA. " 
         "Genera una pregunta de opción múltiple basada en el texto. "
         "PROHIBIDO: No saludes, no expliques, no des introducciones. "
         "FORMATO: Debes devolver ÚNICAMENTE un objeto JSON válido Donde las opciones tengan máximo 5 palabras sin contar nexos."
